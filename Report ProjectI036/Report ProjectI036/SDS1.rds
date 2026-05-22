@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RptDataSource xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Name="SDS1">
+  <ConnectionProperties>
+    <Extension>SQL</Extension>
+    <ConnectString>Data Source=localhost;Initial Catalog=I036</ConnectString>
+  </ConnectionProperties>
+  <DataSourceID>8b9c0d1e-2f3a-4b4c-5d6e-7f8a9b0c1d2e</DataSourceID>
+</RptDataSource>
